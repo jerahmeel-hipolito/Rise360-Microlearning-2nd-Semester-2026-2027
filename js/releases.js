@@ -38,4 +38,5 @@ window.RELEASED_LESSONS = [
   'mas308-L02',
   'bst305-L04',
   'mas204a-L04',
+  'mas308-L03',
 ];
